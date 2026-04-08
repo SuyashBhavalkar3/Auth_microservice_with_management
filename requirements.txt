@@ -1,0 +1,27 @@
+# Core
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+pydantic[email]
+
+# Database
+sqlalchemy
+asyncpg
+alembic
+psycopg2
+
+# Auth / Security
+python-jose[cryptography]==3.3.0
+bcrypt==4.2.0
+passlib==1.7.4
+
+# HTTP (for Supabase OAuth verification if needed)
+httpx
+
+# Email
+# Add sendgrid / resend if you replace the SMTP transport
+
+# Dev / test
+pytest
+pytest-asyncio
